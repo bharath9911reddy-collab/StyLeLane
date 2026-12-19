@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyLeLane - Inventory Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>StyLeLane</h1>
+        <p>Inventory Management System</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+        <p>Welcome to your inventory management system.</p>
+
+        <div class="card">
+            <h3>Total Products</h3>
+            <p>120</p>
+        </div>
+
+        <div class="card">
+            <h3>Available Stock</h3>
+            <p>95</p>
+        </div>
+
+        <div class="card">
+            <h3>Low Stock Items</h3>
+            <p>25</p>
+        </div>
+
+        <h2>Inventory Overview</h2>
+
+<div class="card table-card">
+    <table>
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>T-Shirt</td>
+                <td>Clothing</td>
+                <td>40</td>
+                <td><span class="status available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>Jeans</td>
+                <td>Clothing</td>
+                <td>30</td>
+               <td><span class="status available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>Shoes</td>
+                <td>Footwear</td>
+                <td>5</td>
+                <td><span class="status low-stock">Low Stock</span></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
